@@ -1,0 +1,42 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+.env
+
+# Build output
+/dist
+/build
+
+# React specific
+/.cache
+/.storybook
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor settings
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Dependency directories for various environments
+/coverage
+/test-coverage
+
+# Testing frameworks (Mocha, Jest, etc.)
+/test-results
+
+# .env files for sensitive data
+.env.*
+!.env.example
+
+# Optional: Ignore other generated files like coverage reports
+/coverage/
